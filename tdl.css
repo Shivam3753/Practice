@@ -1,0 +1,116 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.heading{
+    height: 15vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    width: 80vw;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fb6f92;
+    color: #ffe5ec;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.list{
+    width: 80vw;
+    height: 75vh;
+    background-color: #b13857;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+input{
+    width: 85%;
+    height: 50px;
+    border-radius: 10px;
+    border: 2px solid #ffe5ec;
+    padding-left: 5px;
+}
+.addbutton{
+    background-color: #ffe5ec;
+    height: 50px;
+    width: 60px;
+    border: 2px solid #ffe5ec;
+    border-radius: 10px;
+}
+.enterlist{
+    width: 98%;
+    display: flex;
+    justify-content: space-around;
+}
+.addimage{
+    height: 27px;
+    width: 45px;
+}
+.addbutton:hover{
+    background-color: #fb6f92;
+    cursor: pointer;
+}
+.listitems{
+    background-color: #ffe5ec;
+    width: 94%;
+    height: 80%;
+    border: 2px solid #ffe5ec;
+    border-radius: 10px;
+    margin-top: 5px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.addedlist{
+    color: black;
+    border: 2px solid black;
+    border-radius: 5px;
+    height: 40px;
+    width: 98%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 5px;
+}
+.checkbox{
+    height: 15px;
+    width: 15px;
+    margin-left: 5px;
+}
+.deletebutton{
+    width: 25px;
+    height: 22px;
+    margin-right: 3px;
+}
+.deletebutton:hover{
+    cursor: pointer;
+}
+.taskmessage{
+    width: 95%;
+    overflow-x: auto;
+    white-space: nowrap;
+    margin-left: 10px;
+}
+.checkbox:hover{
+    cursor: pointer;
+}
+@media(max-width:650px){
+    input{
+        width: 80%;
+        height: 45px;
+    }
+    .enterlist{
+        width: 95%;
+    }
+    .addbutton{
+        height: 45px;
+        width: 50px;
+        margin-left: 5px;
+    }
+}
