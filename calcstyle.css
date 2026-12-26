@@ -86,6 +86,7 @@ body{
 @media(max-width:450px){
     .calculator{
         height: 58vh;
+        width: 50vw;
     }
     .ele{
         height: 6vh;
