@@ -72,7 +72,7 @@ body{
 }
 @media(max-width:1150px){
     .calculator{
-        height: 53vh;
+        height: 50vh;
     }
     .ele{
         height: 7vh;
